@@ -1,50 +1,41 @@
 {
-	"evLeprechaun":
-	{
-		"name" :
-		{
+	"evLeprechaun" : {
+		"name" : {
 			"plural" : "丛林妖精",
 			"singular" : "丛林妖精"
 		},
-		"advMapAmount" :
-		{
-			 "max" : 20,
-			 "min" : 12
+		"advMapAmount" : {
+			"max" : 20,
+			"min" : 12
 		},
 		"faction" : "evergreen",
 		"aiValue" : 376,
 		"attack" : 9,
-		"cost" :
-		{
+		"cost" : {
 			"gold" : 230
 		},
-		"damage" :
-		{
-			 "max" : 4,
-			 "min" : 4
+		"damage" : {
+			"max" : 4,
+			"min" : 4
 		},
 		"defense" : 8,
 		"fightValue" : 365,
-                "shots" : 16,
-		"graphics" :
-		{
+		"shots" : 16,
+		"graphics" : {
 			"animation" : "evergreen/battle/leprechaun.def",
 			"map" : "evergreen/map/leprechaun.def",
 			"iconSmall" : "evergreen/iconsSmall/leprechaun.bmp",
 			"iconLarge" : "evergreen/iconsBig/leprechaun.bmp",
 			"timeBetweenFidgets" : 1,
-			"animationTime" :
-			{
+			"animationTime" : {
 				"walk" : 1,
 				"attack" : 1,
 				"idle" : 10
 			},
-			"missile" :
-			{
+			"missile" : {
 				"attackClimaxFrame" : 8,
 				"projectile" : "CPRZEAX.DEF",
-				"offset" :
-				{
+				"offset" : {
 					"upperX" : 41,
 					"upperY" : -92,
 					"middleX" : 58,
@@ -52,110 +43,171 @@
 					"lowerX" : 29,
 					"lowerY" : -14
 				},
-				"frameAngles" : [90, 72, 45, 27, 0, -27, -45, -72, -90, 0, 0, 0]
-			},
-			
+				"frameAngles" : [
+					90,
+					72,
+					45,
+					27,
+					0,
+					-27,
+					-45,
+					-72,
+					-90,
+					0,
+					0,
+					0
+				]
+			}
 		},
 
-            "hasDoubleWeek": true,
+		"hasDoubleWeek" : true,
 		"growth" : 8,
 		"hitPoints" : 25,
 		"level" : 3,
-		"sound" :
-		{
-			"attack": "ZELTATTK.wav",
-			"defend": "ZELTDFND.wav",
-			"killed": "ZELTKILL.wav",
-			"move": "ZELTMOVE.wav",
-			"shoot": "ZELTSHOT.wav",
-			"wince": "ZELTWNCE.wav"
+		"sound" : {
+			"attack" : "ZELTATTK.wav",
+			"defend" : "ZELTDFND.wav",
+			"killed" : "ZELTKILL.wav",
+			"move" : "ZELTMOVE.wav",
+			"shoot" : "ZELTSHOT.wav",
+			"wince" : "ZELTWNCE.wav"
 		},
 		"speed" : 7,
-		"abilities" :
-		{
-   	          "SELF_LUCK" :
-			{
+		"abilities" : {
+			"SELF_LUCK" : {
 				"type" : "LUCK",
 				"val" : 1,
-				"valueType" : "AT_LEAST"		
+				"valueType" : "AT_LEAST"
 			},
-            "canshoot" :
-			{
+			"canshoot" : {
 				"type" : "SHOOTER"
 			},
-			"no melee penalty" :
-			{
+			"no melee penalty" : {
 				"type" : "NO_MELEE_PENALTY"
-                        },
-			"generateGold" :
-			{
+			},
+			"generateGold" : {
 				"type" : "GENERATE_RESOURCE",
 				"subtype" : "resource.gold",
 				"val" : 10,
 				"propagator" : "HERO"
 			},
-			"casts" :
-			{
+			"casts" : {
 				"type" : "CASTS",
 				"val" : 3
 			},
-			"castfortune" :
-			{
+			"castfortune" : {
 				"type" : "SPELLCASTER",
-				"subtype" : "spell.fortune",
+				"subtype" : "spell.fortune"
 			}
 		},
-		"stackExperience" :
-		[
+		"stackExperience" : [
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"subtype" : "primarySkill.attack",
 					"type" : "PRIMARY_SKILL"
 				},
-				"values" : [ 0, 1, 1, 2, 2, 2, 3, 3, 3, 4 ]
-			},	
+				"values" : [
+					0,
+					1,
+					1,
+					2,
+					2,
+					2,
+					3,
+					3,
+					3,
+					4
+				]
+			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"subtype" : "primarySkill.defence",
 					"type" : "PRIMARY_SKILL"
 				},
-				"values" : [ 1, 1, 1, 2, 2, 3, 3, 3, 4, 4 ]
+				"values" : [
+					1,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					3,
+					4,
+					4
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"subtype" : "creatureDamageMax",
 					"type" : "CREATURE_DAMAGE"
 				},
-				"values" : [ 0, 1, 1, 1, 2, 2, 2, 3, 3, 4 ]
+				"values" : [
+					0,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					3,
+					3,
+					4
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"subtype" : "creatureDamageMin",
 					"type" : "CREATURE_DAMAGE"
 				},
-				"values" : [ 0, 0, 1, 1, 1, 2, 2, 3, 3, 3 ]
+				"values" : [
+					0,
+					0,
+					1,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					3
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"valueType" : "PERCENT_TO_BASE",
 					"type" : "STACK_HEALTH"
 				},
-				"values" : [ 5, 10, 15, 20, 25, 30, 35, 40, 45, 50 ]
+				"values" : [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"type" : "STACKS_SPEED"
 				},
-				"values" : [ 0, 0, 0, 1, 1, 1, 1, 1, 1, 2 ]
+				"values" : [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
 			}
-		]	
+		]
 	}
 }
-
-

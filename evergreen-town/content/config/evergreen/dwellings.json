@@ -3,77 +3,136 @@
 		"types" : {
 			"evShack" : {
 				"name" : "窝棚",
-				"creatures" : [[ "evHalfling" ]],
+				"creatures" : [
+					[
+						"evHalfling"
+					]
+				],
 				"templates" : {
 					"default" : {
 						"animation" : "evergreen/map/dwellings/dwelling-1.def",
-						"mask" : [ "VVVV", "VVVV", "VVBV", "VVBA" ]
+						"mask" : [
+							"VVVV",
+							"VVVV",
+							"VVBV",
+							"VVBA"
+						]
 					}
 				}
 			},
 			"evCottage" : {
 				"name" : "矮人茅舍",
-				"creatures" : [[ "evDwarfBonecrusher" ]],
+				"creatures" : [
+					[
+						"evDwarfBonecrusher"
+					]
+				],
 				"templates" : {
 					"default" : {
 						"animation" : "evergreen/map/dwellings/dwelling-2.def",
-						"mask" : [ "VVV", "VBB", "VAB" ]
+						"mask" : [
+							"VVV",
+							"VBB",
+							"VAB"
+						]
 					}
 				}
 			},
 			"evBelvedere" : {
 				"name" : "前哨",
-				"creatures" : [[ "evDwarfWarrior" ]],
+				"creatures" : [
+					[
+						"evDwarfWarrior"
+					]
+				],
 				"templates" : {
-					"default" : {	
+					"default" : {
 						"animation" : "evergreen/map/dwellings/dwelling-3.def",
-						"mask" : [ "VVV", "VBB", "VAB" ]
+						"mask" : [
+							"VVV",
+							"VBB",
+							"VAB"
+						]
 					}
 				}
 			},
 			"evHive" : {
 				"name" : "蜂巢",
-				"creatures" : [[ "evWasp" ]],
+				"creatures" : [
+					[
+						"evWasp"
+					]
+				],
 				"templates" : {
 					"default" : {
 						"animation" : "evergreen/map/dwellings/dwelling-4.def",
-						"mask" : [ "VVV", "VVV", "VAV" ]
+						"mask" : [
+							"VVV",
+							"VVV",
+							"VAV"
+						]
 					}
 				}
 			},
 			"evAncientAltar" : {
 				"name" : "远古祭坛",
-				"creatures" : [[ "evSilver" ]],
+				"creatures" : [
+					[
+						"evSilver"
+					]
+				],
 				"guards" : true,
 				"templates" : {
 					"default" : {
 						"animation" : "evergreen/map/dwellings/dwelling-5.def",
-						"mask" : [ "VVVV", "VVVV", "VVBB", "VVAV" ]
+						"mask" : [
+							"VVVV",
+							"VVVV",
+							"VVBB",
+							"VVAV"
+						]
 					}
 				}
 			},
 			"evRunicCircle" : {
 				"name" : "如尼石阵",
-				"creatures" : [[ "evShaman" ]],
+				"creatures" : [
+					[
+						"evShaman"
+					]
+				],
 				"guards" : true,
 				"templates" : {
 					"default" : {
 						"animation" : "evergreen/map/dwellings/dwelling-6.def",
-						"mask" : [ "VVVV", "VVVV", "VVBB", "VVBA" ]
+						"mask" : [
+							"VVVV",
+							"VVVV",
+							"VVBB",
+							"VVBA"
+						]
 					}
 				}
 			},
 			"evMountainLair" : {
 				"name" : "高山崖穴",
-				"creatures" : [[ "evMountain" ]],
+				"creatures" : [
+					[
+						"evMountain"
+					]
+				],
 				"guards" : true,
 				"templates" : {
 					"default" : {
 						"animation" : "evergreen/map/dwellings/dwelling-7.def",
-						"mask" : [ "VVV", "VVV", "VBA" ]
+						"mask" : [
+							"VVV",
+							"VVV",
+							"VBA"
+						]
 					}
 				}
 			}
-		}		
+		}
 	}
 }

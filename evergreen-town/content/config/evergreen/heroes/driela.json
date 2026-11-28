@@ -1,34 +1,40 @@
 {
-	"evdriela" : 
-	{
+	"evdriela" : {
 		"class" : "evsagamore",
 		"female" : true,
-		"texts" :
-		{
+		"texts" : {
 			"name" : "德瑞拉",
 			"biography" : "人们对德瑞拉知之甚少。",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "在侦察术上每级得到5%的额外奖励。",
 				"tooltip" : "技能加成：侦察术",
 				"name" : "侦察术"
 			}
 		},
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "evergreen/heroes/driela/spec-small.png",
 			"specialtyLarge" : "evergreen/heroes/driela/spec-large.png",
 			"large" : "evergreen/heroes/driela/portrait-large.png",
 			"small" : "evergreen/heroes/driela/portrait-small.png"
 		},
-		"army" :
-		[
-			{ "creature" : "evHalfling", "min" : 10, "max" : 15 },
-			{ "creature" : "evDwarfBonecrusher", "min" : 6, "max" : 9 },
-			{ "creature" : "evDwarfWarrior", "min" : 4, "max" : 6}
+		"army" : [
+			{
+				"creature" : "evHalfling",
+				"min" : 10,
+				"max" : 15
+			},
+			{
+				"creature" : "evDwarfBonecrusher",
+				"min" : 6,
+				"max" : 9
+			},
+			{
+				"creature" : "evDwarfWarrior",
+				"min" : 4,
+				"max" : 6
+			}
 		],
-		"skills" :
-		[
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "tactics"
@@ -40,6 +46,6 @@
 		],
 		"specialty" : {
 			"secondary" : "scouting"
-		}	
+		}
 	}
 }

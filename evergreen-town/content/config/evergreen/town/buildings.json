@@ -1,27 +1,20 @@
 {
-	"evergreen" :
-	{
-		"town" :
-		{
-			"buildings" :
-			{
-				"mageGuild1" :
-				{
+	"evergreen" : {
+		"town" : {
+			"buildings" : {
+				"mageGuild1" : {
 					"description" : "进入魔法行会的来访英雄可以学会其中的魔法。",
 					"name" : "1级魔法行会",
-					"cost" :
-					{
+					"cost" : {
 						"wood" : 5,
 						"ore" : 5,
 						"gold" : 2000
 					}
 				},
-				"mageGuild2" :
-				{
+				"mageGuild2" : {
 					"description" : "进入魔法行会的来访英雄可以学会其中的魔法。",
 					"name" : "2级魔法行会",
-					"cost" :
-					{
+					"cost" : {
 						"wood" : 5,
 						"mercury" : 4,
 						"ore" : 5,
@@ -31,12 +24,10 @@
 						"gold" : 1000
 					}
 				},
-				"mageGuild3" :
-				{
+				"mageGuild3" : {
 					"description" : "进入魔法行会的来访英雄可以学会其中的魔法。",
 					"name" : "3级魔法行会",
-					"cost" :
-					{
+					"cost" : {
 						"wood" : 5,
 						"mercury" : 6,
 						"ore" : 5,
@@ -46,12 +37,10 @@
 						"gold" : 1000
 					}
 				},
-				"mageGuild4" : 
-				{
+				"mageGuild4" : {
 					"description" : "进入魔法行会的来访英雄可以学会其中的魔法。",
 					"name" : "4级魔法行会",
-					"cost" :
-					{
+					"cost" : {
 						"wood" : 5,
 						"mercury" : 8,
 						"ore" : 5,
@@ -61,12 +50,10 @@
 						"gold" : 1000
 					}
 				},
-				"mageGuild5" :
-				{
+				"mageGuild5" : {
 					"description" : "进入魔法行会的来访英雄可以学会其中的魔法。",
 					"name" : "5级魔法行会",
-					"cost" :
-					{
+					"cost" : {
 						"wood" : 5,
 						"mercury" : 10,
 						"ore" : 5,
@@ -76,122 +63,119 @@
 						"gold" : 1000
 					}
 				},
-				"tavern" :
-				{
+				"tavern" : {
 					"name" : "酒馆",
 					"description" : "酒馆可提高驻军的士气。",
-					"cost" :
-					{
+					"cost" : {
 						"wood" : 5,
 						"gold" : 500
 					}
 				},
-				"fort" :
-				{
+				"fort" : {
 					"name" : "堡垒",
 					"description" : "堡垒可为你的城镇提供城墙。",
-					"cost" :
-					{
+					"cost" : {
 						"wood" : 20,
 						"ore" : 20,
 						"gold" : 5000
 					}
 				},
-				"citadel" :
-				{
+				"citadel" : {
 					"name" : "大本营",
 					"description" : "大本营不仅使生物的基本生长率提高50%，还能加强城镇的防御设施。",
-					"cost" :
-					{
+					"cost" : {
 						"ore" : 5,
 						"gold" : 2500
 					}
 				},
-				"castle" :
-				{
+				"castle" : {
 					"name" : "城堡",
 					"description" : "城堡可提供2座副箭塔以加强城镇的防御，而且还使生物的基本生长率加倍。",
-					"cost" :
-					{
+					"cost" : {
 						"wood" : 10,
 						"ore" : 10,
 						"gold" : 5000
 					}
 				},
-				"villageHall" :
-				{
+				"villageHall" : {
 					"name" : "议事堂",
 					"description" : "议事堂可以让你购买城镇建筑，并每天向你提供500个金币。",
 					"mode" : "auto"
 				},
-				"townHall" :
-				{
+				"townHall" : {
 					"name" : "内政厅",
 					"description" : "内政厅可以让你购买城镇建筑，并每天向你提供1000个金币。",
-					"cost" :
-					{
+					"cost" : {
 						"gold" : 2500
 					},
-					"requires" : [ "tavern" ],
+					"requires" : [
+						"tavern"
+					],
 					"upgrades" : "villageHall"
 				},
-				"cityHall" :
-				{
+				"cityHall" : {
 					"name" : "议会",
 					"description" : "议会可以让你购买城镇建筑并每天向你提供2000个金币。",
-					"cost" :
-					{
+					"cost" : {
 						"gold" : 5000
 					},
-					"requires" : [ "allOf", [ "mageGuild1" ], [ "blacksmith" ], [ "marketplace" ] ],
+					"requires" : [
+						"allOf",
+						[
+							"mageGuild1"
+						],
+						[
+							"blacksmith"
+						],
+						[
+							"marketplace"
+						]
+					],
 					"upgrades" : "townHall"
 				},
-				"capitol" :
-				{
+				"capitol" : {
 					"name" : "国会",
 					"description" : "国会每天向你提供4000个金币。",
-					"cost" :
-					{
+					"cost" : {
 						"gold" : 10000
 					},
-					"requires" : [ "castle" ],
+					"requires" : [
+						"castle"
+					],
 					"upgrades" : "cityHall"
 				},
-				"marketplace" :
-				{
+				"marketplace" : {
 					"name" : "市场",
 					"description" : "市场可让你交换资源(你所拥有的市场越多，价格越便宜)。",
-					"cost" :
-					{
+					"cost" : {
 						"wood" : 5,
 						"gold" : 500
 					}
 				},
-				"resourceSilo" :
-				{
+				"resourceSilo" : {
 					"description" : "物资仓库每天为你额外提供1水晶。",
 					"name" : "物资仓库",
-					"cost" :
-					{
+					"cost" : {
 						"ore" : 5,
 						"gold" : 5000
 					},
-					"produce": { "crystal": 1 },
-					"requires" : [ "marketplace" ]
+					"produce" : {
+						"crystal" : 1
+					},
+					"requires" : [
+						"marketplace"
+					]
 				},
-				"blacksmith" :
-				{
+				"blacksmith" : {
 					"description" : "铁匠铺可向你的军队提供弩车。",
 					"name" : "铁匠铺",
-					"cost" :
-					{
+					"cost" : {
 						"wood" : 5,
 						"gold" : 500
 					},
 					"warMachine" : "ballista"
 				},
-				"horde1" :
-				{
+				"horde1" : {
 					"description" : "军械库使碎骨者和狂战士的周产量+6。",
 					"name" : "军械库",
 					"cost" : {
@@ -199,19 +183,19 @@
 					},
 					"upgrades" : "dwellingLvl2"
 				},
-				"horde1Upgr" :
-				{
+				"horde1Upgr" : {
 					"description" : "军械库使碎骨者和狂战士的周产量+6。",
 					"name" : "军械库",
 					"cost" : {
 						"gold" : 1000
 					},
 					"upgrades" : "dwellingUpLvl2",
-					"requires" : [ "horde1" ],
+					"requires" : [
+						"horde1"
+					],
 					"mode" : "auto"
 				},
-				"special1" :
-				{
+				"special1" : {
 					"description" : "巨石阵使驻守或来访的英雄暂时拥有双倍的魔法值。",
 					"name" : "巨石阵",
 					"cost" : {
@@ -227,64 +211,100 @@
 						"rewards" : [
 							{
 								"limiter" : {
-									"noneOf" : [ { "manaPercentage" : 200 } ]
+									"noneOf" : [
+										{
+											"manaPercentage" : 200
+										}
+									]
 								},
 								"message" : "@core.genrltxt.579",
 								"manaPercentage" : 200
 							}
 						]
 					},
-					"requires" :["allOf", ["fort"], ["mageGuild1"] ]
+					"requires" : [
+						"allOf",
+						[
+							"fort"
+						],
+						[
+							"mageGuild1"
+						]
+					]
 				},
-				"special2" :
-				{
+				"special2" : {
 					"description" : "森林小屋使每个来访英雄的力量+1。",
 					"name" : "森林小屋",
 					"cost" : {
 						"wood" : 8,
 						"gold" : 1000
 					},
-					"requires" :["allOf", ["fort"], [ "marketplace" ], ["mageGuild1"] ],
+					"requires" : [
+						"allOf",
+						[
+							"fort"
+						],
+						[
+							"marketplace"
+						],
+						[
+							"mageGuild1"
+						]
+					],
 					"configuration" : {
 						"visitMode" : "hero",
 						"rewards" : [
 							{
 								"message" : "@core.genrltxt.582",
-								"primary" : { "spellpower" : 1 }
+								"primary" : {
+									"spellpower" : 1
+								}
 							}
 						]
 					}
 				},
-                "special3" : 
-				{
-				    "description" : "在攻城战中，联盟纪念碑能使部队士气+2。",
+				"special3" : {
+					"description" : "在攻城战中，联盟纪念碑能使部队士气+2。",
 					"name" : "联盟纪念碑",
-					"cost" : 
-					{
+					"cost" : {
 						"wood" : 5,
 						"ore" : 5,
 						"gold" : 1000
 					},
-                    "requires" :["allOf", ["fort"], ["mageGuild3"] ],
+					"requires" : [
+						"allOf",
+						[
+							"fort"
+						],
+						[
+							"mageGuild3"
+						]
+					],
 					"upgradeReplacesBonuses" : true,
-					"bonuses": [
+					"bonuses" : [
 						{
-							"type": "MORALE",
-							"val": 2
+							"type" : "MORALE",
+							"val" : 2
 						}
 					],
 					"upgrades" : "tavern"
-				},	
-				 "special4" : 
-				{
+				},
+				"special4" : {
 					"description" : "联盟花园向来访英雄教授新技能(经验值+1000)，每人一次。",
 					"name" : "联盟花园",
-					"cost" : 
-					{
+					"cost" : {
 						"gems" : 5,
 						"gold" : 1000
 					},
-                    "requires" :["allOf", ["fort"], ["mageGuild2"] ],
+					"requires" : [
+						"allOf",
+						[
+							"fort"
+						],
+						[
+							"mageGuild2"
+						]
+					],
 					"configuration" : {
 						"visitMode" : "hero",
 						"rewards" : [
@@ -294,66 +314,81 @@
 							}
 						]
 					}
-				},	
-                "grail" :
-				{
+				},
+				"grail" : {
 					"description" : "秘术凝晶使每周的生物产量提高50%，每天为你的王国额外提供5000个金币。",
 					"name" : "秘术凝晶"
 				},
-				"dwellingLvl1" :
-				{
+				"dwellingLvl1" : {
 					"description" : "窝棚允许你招募半身人。",
 					"name" : "窝棚",
-					"cost" : 
-					{
+					"cost" : {
 						"gold" : 500,
 						"wood" : 5,
 						"ore" : 5
 					},
-					"requires" : [ "fort" ]
+					"requires" : [
+						"fort"
+					]
 				},
-				"dwellingLvl2" :
-				{
+				"dwellingLvl2" : {
 					"description" : "茅舍允许你招募碎骨者。",
 					"name" : "茅舍",
-					"cost" : 
-					{
+					"cost" : {
 						"gold" : 1000,
 						"wood" : 5,
 						"ore" : 5
 					},
-					"requires" :["fort"]
+					"requires" : [
+						"fort"
+					]
 				},
-				"dwellingLvl3" :
-				{
+				"dwellingLvl3" : {
 					"description" : "前哨允许你招募战斗士。",
 					"name" : "前哨",
-					"cost" : 
-					{
+					"cost" : {
 						"gold" : 1500,
 						"wood" : 5,
 						"ore" : 5,
-                                                "gems" : 5
+						"gems" : 5
 					},
-					"requires" :["allOf", ["dwellingLvl1"], ["fort"] ]
+					"requires" : [
+						"allOf",
+						[
+							"dwellingLvl1"
+						],
+						[
+							"fort"
+						]
+					]
 				},
-				"dwellingLvl4" :
-				{
+				"dwellingLvl4" : {
 					"description" : "蜂巢允许你招募青蜂。",
 					"name" : "蜂巢",
-					"cost" : 
-					{
+					"cost" : {
 						"gold" : 2000,
 						"wood" : 10
 					},
-					"requires" : [ "allOf", ["dwellingLvl2"], ["dwellingLvl3"], ["fort"], ["blacksmith"] ]
+					"requires" : [
+						"allOf",
+						[
+							"dwellingLvl2"
+						],
+						[
+							"dwellingLvl3"
+						],
+						[
+							"fort"
+						],
+						[
+							"blacksmith"
+						]
+					]
 				},
-				"dwellingLvl5" :
-				{
+				"dwellingLvl5" : {
 					"description" : "远古祭坛允许你招募银色飞马兽。",
 					"name" : "远古祭坛",
-					"cost" : 
-					{
+					"cost" : {
 						"gold" : 3000,
 						"wood" : 5,
 						"ore" : 5,
@@ -362,127 +397,194 @@
 						"mercury" : 5,
 						"crystal" : 2
 					},
-					"requires" : [ "allOf",["dwellingLvl3"], ["dwellingLvl4"], ["dwellingLvl3"], ["fort"] ]
+					"requires" : [
+						"allOf",
+						[
+							"dwellingLvl3"
+						],
+						[
+							"dwellingLvl4"
+						],
+						[
+							"dwellingLvl3"
+						],
+						[
+							"fort"
+						]
+					]
 				},
-				"dwellingLvl6" :
-				{
+				"dwellingLvl6" : {
 					"description" : "如尼石阵允许你招募青萨满。",
 					"name" : "如尼石阵",
-					"cost" : 
-					{
+					"cost" : {
 						"gold" : 3000,
 						"wood" : 5,
 						"ore" : 10,
 						"sulfur" : 5
 					},
-					"requires" : [ "allOf", ["dwellingLvl4"], ["dwellingLvl5"],["mageGuild1"], ["fort"] ]
+					"requires" : [
+						"allOf",
+						[
+							"dwellingLvl4"
+						],
+						[
+							"dwellingLvl5"
+						],
+						[
+							"mageGuild1"
+						],
+						[
+							"fort"
+						]
+					]
 				},
-				"dwellingLvl7" :
-				{
+				"dwellingLvl7" : {
 					"description" : "高山崖穴允许你招募高山血污怪。",
 					"name" : "高山崖穴",
-					"cost" : 
-					{
+					"cost" : {
 						"gold" : 15000,
-						"ore"  : 10,
+						"ore" : 10,
 						"crystal" : 15
 					},
-					"requires" : [ "allOf",[ "dwellingLvl6" ], ["fort"], ["mageGuild2"] ]
+					"requires" : [
+						"allOf",
+						[
+							"dwellingLvl6"
+						],
+						[
+							"fort"
+						],
+						[
+							"mageGuild2"
+						]
+					]
 				},
-				"dwellingUpLvl1" :
-				{
+				"dwellingUpLvl1" : {
 					"description" : "高级窝棚允许你招募半身人勇者。",
 					"name" : "高级窝棚",
-					"cost" : 
-					{
-						"gold" : 1000,
-						
+					"cost" : {
+						"gold" : 1000
 					},
-					"requires" :   ["fort"],
+					"requires" : [
+						"fort"
+					],
 					"upgrades" : "dwellingLvl1"
 				},
-				"dwellingUpLvl2" :
-				{
+				"dwellingUpLvl2" : {
 					"description" : "高级茅舍允许你招募狂战士。",
 					"name" : "高级茅舍",
-					"cost" :
-					{
+					"cost" : {
 						"gold" : 1500,
 						"wood" : 10,
-						"ore"  : 5,
+						"ore" : 5
 					},
-					"requires" :   ["fort"],
+					"requires" : [
+						"fort"
+					],
 					"upgrades" : "dwellingLvl2"
 				},
-				"dwellingUpLvl3" :
-				{
+				"dwellingUpLvl3" : {
 					"description" : "高级前哨允许你招募战狂者。",
 					"name" : "高级前哨",
-					"cost" : 
-					{
+					"cost" : {
 						"gold" : 2000,
 						"wood" : 5,
-						"ore" : 5,
+						"ore" : 5
 					},
-					"requires" :   [ "allOf", ["fort"],["dwellingUpLvl1"] ],		
+					"requires" : [
+						"allOf",
+						[
+							"fort"
+						],
+						[
+							"dwellingUpLvl1"
+						]
+					],
 					"upgrades" : "dwellingLvl3"
 				},
-				"dwellingUpLvl4" :
-				{
+				"dwellingUpLvl4" : {
 					"description" : "高级蜂巢允许你招募兵蜂。",
 					"name" : "高级蜂巢",
-					"cost" : 
-					{	
+					"cost" : {
 						"gold" : 3000,
 						"wood" : 10
 					},
-                    "requires" :  [ "allOf", ["dwellingUpLvl3"],["fort"] ],
+					"requires" : [
+						"allOf",
+						[
+							"dwellingUpLvl3"
+						],
+						[
+							"fort"
+						]
+					],
 					"upgrades" : "dwellingLvl4"
 				},
-				"dwellingUpLvl5" :
-				{
-					
+				"dwellingUpLvl5" : {
 					"description" : "高级远古祭坛允许你招募银色独角兽。",
 					"name" : "高级远古祭坛",
-					"cost" : 
-					{
+					"cost" : {
 						"wood" : 5,
 						"gold" : 3000,
 						"ore" : 5,
 						"gems" : 5
-						
 					},
-					"requires" : [ "allOf", ["dwellingLvl6"], ["fort"]],
+					"requires" : [
+						"allOf",
+						[
+							"dwellingLvl6"
+						],
+						[
+							"fort"
+						]
+					],
 					"upgrades" : "dwellingLvl5"
 				},
-				"dwellingUpLvl6" :
-				{
+				"dwellingUpLvl6" : {
 					"description" : "高级如尼石阵允许你招募魁萨满。",
 					"name" : "高级如尼石阵",
-					"cost" : 
-					{
+					"cost" : {
 						"gold" : 3000,
 						"ore" : 5,
-                        "sulfur" : 5,
+						"sulfur" : 5,
 						"crystal" : 5
 					},
-					"requires" :  [ "allOf", ["dwellingUpLvl5"],["mageGuild2"], ["fort"] ],
+					"requires" : [
+						"allOf",
+						[
+							"dwellingUpLvl5"
+						],
+						[
+							"mageGuild2"
+						],
+						[
+							"fort"
+						]
+					],
 					"upgrades" : "dwellingLvl6"
 				},
-				"dwellingUpLvl7" :
-				{
+				"dwellingUpLvl7" : {
 					"description" : "高级高山崖穴允许你招募远古血污怪。",
 					"name" : "高级高山崖穴",
-					"cost" : 
-					{
-
+					"cost" : {
 						"gold" : 20000,
 						"gems" : 10,
 						"ore" : 5,
-                        "sulfur" : 10,
+						"sulfur" : 10,
 						"crystal" : 10
 					},
-					"requires" :  [ "allOf", ["dwellingUpLvl4"],["mageGuild3"], ["fort"] ],
+					"requires" : [
+						"allOf",
+						[
+							"dwellingUpLvl4"
+						],
+						[
+							"mageGuild3"
+						],
+						[
+							"fort"
+						]
+					],
 					"upgrades" : "dwellingLvl7"
 				}
 			}

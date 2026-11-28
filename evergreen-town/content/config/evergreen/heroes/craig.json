@@ -1,31 +1,38 @@
 {
-	"evcraig" :
-	{
+	"evcraig" : {
 		"class" : "evsagamore",
 		"female" : false,
-		"texts" :
-		{
+		"texts" : {
 			"name" : "克莱格",
 			"biography" : "人们对克莱格知之甚少。",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "在防御术上每级得到5%的额外奖励。",
 				"tooltip" : "技能加成：防御术",
 				"name" : "防御术"
 			}
 		},
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "evergreen/heroes/craig/spec-small.png",
 			"specialtyLarge" : "evergreen/heroes/craig/spec-large.png",
 			"large" : "evergreen/heroes/craig/portrait-large.png",
 			"small" : "evergreen/heroes/craig/portrait-small.png"
 		},
-		"army" :
-		[
-			{ "creature" : "evHalfling", "min" : 10, "max" : 15 },
-			{ "creature" : "evDwarfBonecrusher", "min" : 6, "max" : 9 },
-			{ "creature" : "evDwarfWarrior", "min" : 4, "max" : 6}
+		"army" : [
+			{
+				"creature" : "evHalfling",
+				"min" : 10,
+				"max" : 15
+			},
+			{
+				"creature" : "evDwarfBonecrusher",
+				"min" : 6,
+				"max" : 9
+			},
+			{
+				"creature" : "evDwarfWarrior",
+				"min" : 4,
+				"max" : 6
+			}
 		],
 		"skills" : [
 			{

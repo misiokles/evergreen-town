@@ -5,74 +5,71 @@
 	"contact" : "http://forum.vcmi.eu/index.php",
 	"version" : "1.0.3",
 	"modType" : "Town",
- 	"compatibility" :
-	{
+	"compatibility" : {
 		"min" : "1.7.0"
 	},
-    "changelog" :
-    {
+	"changelog" : {
 		"1.0.3" : [
 			"VCMI 1.8 JSON migration: Updated bonus value types: INDEPENDENT_MAX -> AT_LEAST, INDEPENDENT_MIN -> AT_MOST.",
 			"Migrated Enchanted to COMBAT_EVENT_TRIGGER definitions.",
 			"Migrated Fearless to FEARFUL with AT_MOST 0.",
 			"Replaced numeric attack, defence and damage subtypes in Berserker and Bonecrusher Stack Experience."
 		],
-		"1.0.2"    : [ "English translation" ],
-        "1.0.1"    : [ "Works with vcmi-1.7" ],
-		"1.0.0"    : [ "Initial release with 2 Ash templates"]
-    },
-	"language": "chinese",
-	"chinese": {
-		"name": "树塔",
-		"description": "新城镇树塔。"
+		"1.0.2" : [
+			"English translation"
+		],
+		"1.0.1" : [
+			"Works with vcmi-1.7"
+		],
+		"1.0.0" : [
+			"Initial release with 2 Ash templates"
+		]
 	},
-	"english": {
-		"name": "Evergreen town",
-		"description": "Another nature-oriented town with magical creatures",
-		"translations": [
+	"language" : "chinese",
+	"chinese" : {
+		"name" : "树塔",
+		"description" : "新城镇树塔。"
+	},
+	"english" : {
+		"name" : "Evergreen town",
+		"description" : "Another nature-oriented town with magical creatures",
+		"translations" : [
 			"config/evergreen/english.json"
 		]
 	},
-	"factions" :
-	[
+	"factions" : [
 		"config/evergreen/town/buildings.json",
 		"config/evergreen/town/faction.json",
 		"config/evergreen/town/siege.json",
 		"config/evergreen/town/spells.json",
 		"config/evergreen/town/structures.json",
 		"config/evergreen/town/puzzle.json"
-
 	],
-	"creatures" :
-	[
+	"creatures" : [
 		"config/evergreen/creatures/Halfling.json",
 		"config/evergreen/creatures/Brave.json",
 		"config/evergreen/creatures/BattleHalfling.json",
-        "config/evergreen/creatures/DwarfBonecrusher.json",
+		"config/evergreen/creatures/DwarfBonecrusher.json",
 		"config/evergreen/creatures/DwarfBerserker.json",
 		"config/evergreen/creatures/Shaman.json",
 		"config/evergreen/creatures/Supreme.json",
 		"config/evergreen/creatures/Silver.json",
-		"config/evergreen/creatures/Unicorn.json",		
-        "config/evergreen/creatures/Wasp.json",
+		"config/evergreen/creatures/Unicorn.json",
+		"config/evergreen/creatures/Wasp.json",
 		"config/evergreen/creatures/WaspGuard.json",
 		"config/evergreen/creatures/Mountain.json",
 		"config/evergreen/creatures/Ancient.json",
 		"config/evergreen/creatures/Spriggan.json",
-        "config/evergreen/creatures/Leprechaun.json",
-        "config/evergreen/creatures/DwarfWarrior.json",
-        "config/evergreen/creatures/DwarfVeteran.json"
-
+		"config/evergreen/creatures/Leprechaun.json",
+		"config/evergreen/creatures/DwarfWarrior.json",
+		"config/evergreen/creatures/DwarfVeteran.json"
 	],
-	"heroClasses" :
-	[
+	"heroClasses" : [
 		"config/evergreen/classes/sagamore.json",
 		"config/evergreen/classes/sacrificer.json"
-
 	],
 
-	"heroes" :
-	[
+	"heroes" : [
 		"config/evergreen/heroes/arsai.json",
 		"config/evergreen/heroes/beldorn.json",
 		"config/evergreen/heroes/beledlen.json",
@@ -89,8 +86,11 @@
 		"config/evergreen/heroes/ranin.json",
 		"config/evergreen/heroes/sinofein.json",
 		"config/evergreen/heroes/velina.json"
-		
 	],
-    "objects" : [ "config/evergreen/dwellings.json" ],
-	"spells" : [ "config/evergreen/spells/moat.json" ]
+	"objects" : [
+		"config/evergreen/dwellings.json"
+	],
+	"spells" : [
+		"config/evergreen/spells/moat.json"
+	]
 }

@@ -1,34 +1,40 @@
 {
-	"evdevek" : 
-	{
+	"evdevek" : {
 		"class" : "evsagamore",
 		"female" : false,
-		"texts" :
-		{
+		"texts" : {
 			"name" : "德维克",
 			"biography" : "人们对德维克知之甚少。",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "在战术技能上每级得到5%的额外奖励。",
 				"tooltip" : "技能加成：战术",
 				"name" : "战术"
 			}
 		},
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "evergreen/heroes/devek/spec-small.png",
 			"specialtyLarge" : "evergreen/heroes/devek/spec-large.png",
 			"large" : "evergreen/heroes/devek/portrait-large.png",
 			"small" : "evergreen/heroes/devek/portrait-small.png"
 		},
-		"army" :
-		[
-			{ "creature" : "evHalfling", "min" : 10, "max" : 15 },
-			{ "creature" : "evDwarfBonecrusher", "min" : 6, "max" : 9 },
-			{ "creature" : "evDwarfWarrior", "min" : 4, "max" : 6}
+		"army" : [
+			{
+				"creature" : "evHalfling",
+				"min" : 10,
+				"max" : 15
+			},
+			{
+				"creature" : "evDwarfBonecrusher",
+				"min" : 6,
+				"max" : 9
+			},
+			{
+				"creature" : "evDwarfWarrior",
+				"min" : 4,
+				"max" : 6
+			}
 		],
-		"skills" :
-		[
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "diplomacy"
@@ -55,6 +61,6 @@
 					"valueType" : "PERCENT_TO_TARGET_TYPE"
 				}
 			}
-		}		
+		}
 	}
 }

@@ -1,40 +1,44 @@
 {
-	"evergreenRanin" : 
-	{
-
+	"evergreenRanin" : {
 		"class" : "evsacrificer",
 		"female" : true,
-		"texts" :
-		{
+		"texts" : {
 			"name" : "拉宁",
 			"biography" : "人们对拉宁知之甚少。",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "为王国每天额外提供350个金币。",
 				"tooltip" : "每天+350个金币",
 				"name" : "+350个金币"
 			}
 		},
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "evergreen/heroes/ranin/spec-small.png",
 			"specialtyLarge" : "evergreen/heroes/ranin/spec-large.png",
 			"large" : "evergreen/heroes/ranin/portrait-large.png",
 			"small" : "evergreen/heroes/ranin/portrait-small.png"
 		},
 
-		"spellbook" :
-		[
-		       "viewEarth"
+		"spellbook" : [
+			"viewEarth"
 		],
-                "army" :
-		[
-			{ "creature" : "evHalfling", "min" : 10, "max" : 15 },
-			{ "creature" : "evDwarfBonecrusher", "min" : 6, "max" : 9 },
-			{ "creature" : "evDwarfWarrior", "min" : 4, "max" : 6}
+		"army" : [
+			{
+				"creature" : "evHalfling",
+				"min" : 10,
+				"max" : 15
+			},
+			{
+				"creature" : "evDwarfBonecrusher",
+				"min" : 6,
+				"max" : 9
+			},
+			{
+				"creature" : "evDwarfWarrior",
+				"min" : 4,
+				"max" : 6
+			}
 		],
-		"skills" :
-		[
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "wisdom"

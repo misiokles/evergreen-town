@@ -1,135 +1,201 @@
 {
-	"evUnicorn":
-	{
-		"name" :
-		{
+	"evUnicorn" : {
+		"name" : {
 			"plural" : "银色独角兽",
 			"singular" : "银色独角兽"
 		},
-		"advMapAmount" :
-		{
-			 "max" : 12,
-			 "min" : 8
+		"advMapAmount" : {
+			"max" : 12,
+			"min" : 8
 		},
 		"faction" : "evergreen",
 		"aiValue" : 613,
 		"attack" : 14,
 		"doubleWide" : true,
-                "cost" :
-		{
+		"cost" : {
 			"gold" : 550
 		},
-		"damage" :
-		{
-			 "max" : 18,
-			 "min" : 15
+		"damage" : {
+			"max" : 18,
+			"min" : 15
 		},
 		"defense" : 13,
 		"fightValue" : 582,
-		"graphics" :
-		{
+		"graphics" : {
 			"animation" : "evergreen/battle/unicorn.def",
-			"animationTime" : { "attack" : 1,  "idle" : 10, "walk" : 1 },
+			"animationTime" : {
+				"attack" : 1,
+				"idle" : 10,
+				"walk" : 1
+			},
 			"map" : "evergreen/map/unicorn.def",
 			"iconSmall" : "evergreen/iconsSmall/unicorn.bmp",
 			"iconLarge" : "evergreen/iconsBig/unicorn.bmp",
 			"timeBetweenFidgets" : 1
-        },
+		},
 		"growth" : 3,
 		"hitPoints" : 60,
 		"level" : 5,
-		
-		"sound" :
-		{
-			"attack": "PEGAATTK.wav",
-			"defend": "PEGADFND.wav",
-			"killed": "PEGAKILL.wav",
-			"move": "PEGAMOVE.wav",
-			"wince": "PEGAWNCE.wav"
+
+		"sound" : {
+			"attack" : "PEGAATTK.wav",
+			"defend" : "PEGADFND.wav",
+			"killed" : "PEGAKILL.wav",
+			"move" : "PEGAMOVE.wav",
+			"wince" : "PEGAWNCE.wav"
 		},
 		"speed" : 10,
-		"abilities" :
-		{
-			"canFly" : 
-			{
+		"abilities" : {
+			"canFly" : {
 				"type" : "FLYING"
 			},
-			"spellResistAura" :
-			{
+			"spellResistAura" : {
 				"type" : "SPELL_RESISTANCE_AURA",
 				"val" : 30
-			 },
-		      "immuneToMind" : 
-			{
+			},
+			"immuneToMind" : {
 				"type" : "MIND_IMMUNITY"
 			},
-			"blinds" :
-			{
+			"blinds" : {
 				"type" : "SPELL_AFTER_ATTACK",
 				"subtype" : "blind",
 				"val" : 50,
-				"addInfo" : [1, 2]
+				"addInfo" : [
+					1,
+					2
+				]
 			}
 		},
-		"stackExperience" :
- 
-		[
+		"stackExperience" : [
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"subtype" : "attack",
 					"type" : "PRIMARY_SKILL"
 				},
-				"values" : [ 1, 1, 2, 3, 4, 5, 5, 6, 7, 8 ]
-			},	
+				"values" : [
+					1,
+					1,
+					2,
+					3,
+					4,
+					5,
+					5,
+					6,
+					7,
+					8
+				]
+			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"subtype" : "defence",
 					"type" : "PRIMARY_SKILL"
 				},
-				"values" : [ 1, 2, 3, 3, 4, 4, 6, 6, 7, 8 ]
+				"values" : [
+					1,
+					2,
+					3,
+					3,
+					4,
+					4,
+					6,
+					6,
+					7,
+					8
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"subtype" : "creatureDamageMax",
 					"type" : "CREATURE_DAMAGE"
 				},
-				"values" : [ 1, 2, 2, 3, 4, 4, 5, 6, 7, 7 ]
+				"values" : [
+					1,
+					2,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					7
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"subtype" : "creatureDamageMin",
 					"type" : "CREATURE_DAMAGE"
 				},
-				"values" : [ 0, 1, 2, 3, 3, 4, 5, 6, 6, 7 ]
+				"values" : [
+					0,
+					1,
+					2,
+					3,
+					3,
+					4,
+					5,
+					6,
+					6,
+					7
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"type" : "STACKS_SPEED"
 				},
-				"values" : [ 0, 0, 0, 1, 1, 1, 1, 1, 1, 2]
+				"values" : [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"type" : "SPELL_AFTER_ATTACK",
 					"subtype" : "blind",
-					"addInfo" : [ 1, 2]
+					"addInfo" : [
+						1,
+						2
+					]
 				},
-				"values" : [ 0, 5, 5, 10, 10, 15, 15, 20, 25, 30 ]				
+				"values" : [
+					0,
+					5,
+					5,
+					10,
+					10,
+					15,
+					15,
+					20,
+					25,
+					30
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"type" : "FEARFUL",
 					"valueType" : "AT_MOST",
 					"val" : 10
 				},
-				"values" : [ false, false, false, false, false, true, true, true, true, true ]
+				"values" : [
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true,
+					true,
+					true
+				]
 			}
 		]
 	}

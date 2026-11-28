@@ -1,39 +1,44 @@
 {
-	"evbulinar" : 
-	{
+	"evbulinar" : {
 		"class" : "evsacrificer",
 		"female" : false,
-		"texts" :
-		{
+		"texts" : {
 			"name" : "布里纳",
 			"biography" : "人们对布里纳知之甚少。",
-			"specialty" : 
-			{
+			"specialty" : {
 				"description" : "使用埋设地雷魔法时效果大增，但还要取决于英雄级别与目标级别之差(目标的级别越低，效果越好)。",
 				"tooltip" : "魔法增强：埋设地雷",
 				"name" : "埋设地雷"
 			}
 		},
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "evergreen/heroes/bulinar/spec-small.png",
 			"specialtyLarge" : "evergreen/heroes/bulinar/spec-large.png",
 			"large" : "evergreen/heroes/bulinar/portrait-large.png",
 			"small" : "evergreen/heroes/bulinar/portrait-small.png"
 		},
 
-		"spellbook" :
-		[
+		"spellbook" : [
 			"landMine"
 		],
-		"army" :
-		[
-			{ "creature" : "evHalfling", "min" : 10, "max" : 15 },
-			{ "creature" : "evDwarfBonecrusher", "min" : 6, "max" : 9 },
-			{ "creature" : "evDwarfWarrior", "min" : 4, "max" : 6}
+		"army" : [
+			{
+				"creature" : "evHalfling",
+				"min" : 10,
+				"max" : 15
+			},
+			{
+				"creature" : "evDwarfBonecrusher",
+				"min" : 6,
+				"max" : 9
+			},
+			{
+				"creature" : "evDwarfWarrior",
+				"min" : 4,
+				"max" : 6
+			}
 		],
-		"skills" :
-		[
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "wisdom"
@@ -52,8 +57,6 @@
 					"val" : 3
 				}
 			}
-		}		
+		}
 	}
 }
-
-

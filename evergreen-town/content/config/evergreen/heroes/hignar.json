@@ -1,40 +1,44 @@
 {
-	"evhignar" : 
-	{
+	"evhignar" : {
 		"class" : "evsagamore",
 		"female" : false,
-        "texts" :
-		{
+		"texts" : {
 			"name" : "辛格纳",
 			"biography" : "人们对辛格纳知之甚少。",
-			"specialty" : 
-			{
+			"specialty" : {
 				"description" : "使用护体石肤魔法时效果大增。",
 				"tooltip" : "魔法增强：护体石肤",
 				"name" : "护体石肤"
 			}
 		},
-		"images" :
-		{
-			
+		"images" : {
 			"specialtySmall" : "evergreen/heroes/hignar/spec-small.png",
 			"specialtyLarge" : "evergreen/heroes/hignar/spec-large.png",
 			"large" : "evergreen/heroes/hignar/portrait-large.png",
 			"small" : "evergreen/heroes/hignar/portrait-small.png"
 		},
 
-		"spellbook" :
-		[
+		"spellbook" : [
 			"stoneSkin"
 		],
-		"army" :
-		[
-			{ "creature" : "evHalfling", "min" : 10, "max" : 15 },
-			{ "creature" : "evDwarfBonecrusher", "min" : 6, "max" : 9 },
-			{ "creature" : "evDwarfWarrior", "min" : 4, "max" : 6}
+		"army" : [
+			{
+				"creature" : "evHalfling",
+				"min" : 10,
+				"max" : 15
+			},
+			{
+				"creature" : "evDwarfBonecrusher",
+				"min" : 6,
+				"max" : 9
+			},
+			{
+				"creature" : "evDwarfWarrior",
+				"min" : 4,
+				"max" : 6
+			}
 		],
-		"skills" :
-		[
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "wisdom"
@@ -53,6 +57,6 @@
 					"val" : 3
 				}
 			}
-		}		
+		}
 	}
 }
