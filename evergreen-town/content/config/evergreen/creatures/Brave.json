@@ -81,7 +81,7 @@
 			{
 				"type" : "LUCK",
 				"val" : 1,
-				"valueType" : "INDEPENDENT_MAX"
+				"valueType" : "AT_LEAST"
 			},
 			"no melee penalty" :
 			{
@@ -134,18 +134,14 @@
 			},
 			{
 				"bonus" :
-				{
-					"type" : "ENCHANTED",
-					"subtype" : "slayer",
-					"val" : 3
-				},
+				{"type": "COMBAT_EVENT_TRIGGER", "subtype": "enchanted", "val": 3, "addInfo": {"spell": "slayer", "massive": false}},
 				"values" : [ 0, 0, 0, 1, 1, 1, 2, 2, 3, 3 ]	
 			},
 			{
 				"bonus" :
 				{
 					"type" : "FEARFUL",
-					"valueType" : "INDEPENDENT_MIN",
+					"valueType" : "AT_MOST",
 					"val" : 20
 				},
 				"values" : [ false, false, false, false, false, false, true, true, true, true ]

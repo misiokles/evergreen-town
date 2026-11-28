@@ -126,7 +126,7 @@
 				"bonus" :
 				{
 					"type" : "FEARFUL",
-					"valueType" : "INDEPENDENT_MIN",
+					"valueType" : "AT_MOST",
 					"val" : 10
 				},
 				"values" : [ false, false, false, false, false, true, true, true, true, true ]

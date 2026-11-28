@@ -3,7 +3,7 @@
 	"description" : "Evergreen town.",
 	"author" : "Zeryss,Acidchalk",
 	"contact" : "http://forum.vcmi.eu/index.php",
-	"version" : "1.0.2",
+	"version" : "1.0.3",
 	"modType" : "Town",
  	"compatibility" :
 	{
@@ -11,6 +11,12 @@
 	},
     "changelog" :
     {
+		"1.0.3" : [
+			"VCMI 1.8 JSON migration: Updated bonus value types: INDEPENDENT_MAX -> AT_LEAST, INDEPENDENT_MIN -> AT_MOST.",
+			"Migrated Enchanted to COMBAT_EVENT_TRIGGER definitions.",
+			"Migrated Fearless to FEARFUL with AT_MOST 0.",
+			"Replaced numeric attack, defence and damage subtypes in Berserker and Bonecrusher Stack Experience."
+		],
 		"1.0.2"    : [ "English translation" ],
         "1.0.1"    : [ "Works with vcmi-1.7" ],
 		"1.0.0"    : [ "Initial release with 2 Ash templates"]
