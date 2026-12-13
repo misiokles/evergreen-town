@@ -7,7 +7,7 @@
 			"130px" : "evergreen/creature-bg-130px"
 		},
 		"name" : "树塔",
-		"nativeTerrain" : "grass",
+		"nativeTerrain" : [ "grass" ],
 		"town" : {
 			"musicTheme" : [
 				"music/evergreen/theme"

@@ -204,7 +204,7 @@
 					},
 					"configuration" : {
 						"resetParameters" : {
-							"period" : 7,
+							"days" : 7,
 							"visitors" : true
 						},
 						"visitMode" : "once", // Should be 'once' to match (somewhat buggy) H3 logic
