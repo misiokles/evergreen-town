@@ -9,7 +9,12 @@
 		"min" : "1.8.0"
 	},
 	"changelog" : {
-		"1.0.4" : ["VCMI 1.8 compatibility and archival configuration cleanup.", "Migrated deprecated combat triggers to Battle Events.", "Migrated spell specialty scaling.", "Updated native terrain configuration."],
+		"1.0.4" : [
+			"VCMI 1.8 compatibility and archival configuration cleanup.",
+			"Migrated deprecated combat triggers to Battle Events.",
+			"Migrated spell specialty scaling.",
+			"Updated native terrain configuration."
+		],
 		"1.0.3" : [
 			"VCMI 1.8 JSON migration: Updated bonus value types: INDEPENDENT_MAX -> AT_LEAST, INDEPENDENT_MIN -> AT_MOST.",
 			"Migrated Enchanted to COMBAT_EVENT_TRIGGER definitions.",
